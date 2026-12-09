@@ -8,6 +8,7 @@ Group: System/Libraries
 Source0: http://download.kde.org/stable/frameworks/%(echo %{version} |cut -d. -f1-2)/%{name}-%{version}.tar.xz
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 BuildRequires: cmake(KF5Kirigami2) >= %(echo %{version} |cut -d. -f1-2).0
 BuildRequires: cmake(KF5ConfigWidgets)
 BuildRequires: cmake(KF5IconThemes)
